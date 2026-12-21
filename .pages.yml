@@ -1,0 +1,97 @@
+media:
+  - name: images
+    label: Website images
+    input: uploads
+    output: /uploads
+    categories: [image]
+    rename: safe
+
+content:
+  - name: website
+    label: Website content
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: brand
+        label: Company name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: hero_title
+        label: Homepage headline
+        type: string
+      - name: hero_text
+        label: Homepage introduction
+        type: text
+      - name: about_title
+        label: About heading
+        type: string
+      - name: about_paragraph_1
+        label: About paragraph 1
+        type: text
+      - name: about_paragraph_2
+        label: About paragraph 2
+        type: text
+      - name: services_intro
+        label: Services introduction
+        type: text
+      - name: services
+        label: Services
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Service name
+            type: string
+          - name: description
+            label: Description
+            type: text
+      - name: portfolio_intro
+        label: Portfolio introduction
+        type: text
+      - name: portfolio
+        label: Portfolio projects
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Project title
+            type: string
+          - name: description
+            label: Project description
+            type: text
+          - name: image
+            label: Project image
+            type: image
+            options:
+              media: images
+      - name: contact_title
+        label: Contact heading
+        type: string
+      - name: contact_text
+        label: Contact message
+        type: text
+      - name: email
+        label: Business email
+        type: string
+      - name: phone
+        label: Phone number
+        type: string
+      - name: whatsapp
+        label: WhatsApp number with country code
+        type: string
+      - name: facebook
+        label: Facebook page URL
+        type: string
+      - name: tiktok
+        label: TikTok URL
+        type: string
+      - name: instagram
+        label: Instagram URL
+        type: string
+
+settings:
+  content:
+    merge: true
