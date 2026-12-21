@@ -1,0 +1,67 @@
+{
+  "brand": "AP Media Group",
+  "tagline": "Creating Visibility. Building Brands.",
+  "hero_title": "CREATING VISIBILITY. BUILDING BRANDS.",
+  "hero_text": "Professional media production, creative storytelling and live broadcasting. We bring your vision to life through powerful visual communication.",
+  "about_title": "About AP Media Group",
+  "about_paragraph_1": "AP Media Group is an international media production company under TechSave Solutions, committed to delivering professional media, visual storytelling and broadcasting solutions.",
+  "about_paragraph_2": "We connect brands, people and audiences through creativity, innovation and technology.",
+  "services_intro": "Creative solutions for a connected world.",
+  "services": [
+    {
+      "name": "Photography",
+      "description": "Professional sports, corporate, event and commercial photography."
+    },
+    {
+      "name": "Videography",
+      "description": "Event coverage, promotional videos, documentaries and storytelling."
+    },
+    {
+      "name": "Live Broadcasting",
+      "description": "Football matches, events and multi-camera live production."
+    },
+    {
+      "name": "Video Editing",
+      "description": "Professional editing, highlights and engaging video content."
+    },
+    {
+      "name": "Digital Media",
+      "description": "Social media management, graphics and brand communication."
+    },
+    {
+      "name": "Creative Production",
+      "description": "Complete media production solutions for organisations and businesses."
+    }
+  ],
+  "portfolio_intro": "Stories told through our lens.",
+  "portfolio": [
+    {
+      "title": "Sports Media",
+      "description": "Football coverage",
+      "image": ""
+    },
+    {
+      "title": "Events",
+      "description": "Event production",
+      "image": ""
+    },
+    {
+      "title": "Broadcasting",
+      "description": "Live production",
+      "image": ""
+    },
+    {
+      "title": "Creative Media",
+      "description": "Digital storytelling",
+      "image": ""
+    }
+  ],
+  "contact_title": "Let's Work Together",
+  "contact_text": "Have a project, event or broadcasting opportunity? Contact AP Media Group for professional media solutions.",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "facebook": "",
+  "tiktok": "",
+  "instagram": ""
+}
